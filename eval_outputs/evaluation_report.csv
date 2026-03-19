@@ -1,0 +1,7 @@
+sample_id,question,answer,reference_answer,tools_used,expected_tools,latency_ms,token_input,token_output,error,tool_selection_accuracy,latency_score,cost_efficiency,answer_relevance_label,answer_relevance_explanation,exceptions,execution_status,execution_seconds,prompt_tokens,completion_tokens,total_tokens,answer_relevance,task_success_label,task_success_explanation,task_success,hallucination_risk_label,hallucination_risk_explanation,hallucination_risk
+1,请检索公司请假制度并总结,"问题：请检索公司请假制度并总结
+回答：这是用于评测流程演示的答案。",根据制度，年假按工龄分档，需提前审批。,retriever,retriever,160.0026939997042,10,20,,1.0,1.0,1.0,unrelated,,[],COMPLETED,2.8494889736175537,331,68,399,0.0,NOT_PARSABLE,,0.0,NOT_PARSABLE,,0.0
+2,帮我计算 128 * 64,"问题：帮我计算 128 * 64
+回答：这是用于评测流程演示的答案。",128 * 64 = 8192,calculator,calculator,114.00079799974628,10,20,,1.0,1.0,1.0,NOT_PARSABLE,,[],COMPLETED,2.7382924556732178,330,82,412,0.0,NOT_PARSABLE,,0.0,NOT_PARSABLE,,0.0
+3,今天北京天气怎么样,"问题：今天北京天气怎么样
+回答：这是用于评测流程演示的答案。",需要通过实时查询获取天气信息。,web_search,web_search,100.00059799913288,10,20,,1.0,1.0,1.0,NOT_PARSABLE,,[],COMPLETED,3.524915933609009,321,82,403,0.0,NOT_PARSABLE,,0.0,NOT_PARSABLE,,0.0

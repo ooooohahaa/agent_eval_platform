@@ -1,0 +1,140 @@
+# =========================
+# Python & Project Artifacts
+# =========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# mypy
+.mypy_cache/
+
+# =========================
+# IDE & Editor Files
+# =========================
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS generated files
+# =========================
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =========================
+# Sensitive Information & Keys
+# =========================
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Keys & Certificates
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+*.jks
+*.jceks
+*.rsa
+*.dsa
+*.ed25519
+*.ecdsa
+id_rsa
+id_dsa
+id_ed25519
+id_ecdsa
+
+# Credentials & Configs
+secrets.json
+secret.json
+credentials.json
+aws_credentials
+gcp_credentials.json
+.aws/
+.gcp/
+.azure/
+config.json
+.npmrc
+.dockercfg
+
+# Other potentially sensitive files
+*.sqlite3
+db.sqlite3
+*.log
+*.bak
+*.swp
+*~

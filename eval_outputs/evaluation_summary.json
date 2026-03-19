@@ -1,0 +1,18 @@
+{
+  "sample_count": 3,
+  "metric_means": {
+    "latency_ms": 124.66802999952779,
+    "token_input": 10.0,
+    "token_output": 20.0,
+    "tool_selection_accuracy": 1.0,
+    "latency_score": 1.0,
+    "cost_efficiency": 1.0,
+    "execution_seconds": 3.0375657876332602,
+    "prompt_tokens": 327.3333333333333,
+    "completion_tokens": 77.33333333333333,
+    "total_tokens": 404.6666666666667,
+    "answer_relevance": 0.0,
+    "task_success": 0.0,
+    "hallucination_risk": 0.0
+  }
+}

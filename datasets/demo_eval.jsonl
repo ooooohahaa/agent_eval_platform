@@ -1,0 +1,3 @@
+{"sample_id":"1","question":"请检索公司请假制度并总结","reference_answer":"根据制度，年假按工龄分档，需提前审批。","expected_tools":["retriever"]}
+{"sample_id":"2","question":"帮我计算 128 * 64","reference_answer":"128 * 64 = 8192","expected_tools":["calculator"]}
+{"sample_id":"3","question":"今天北京天气怎么样","reference_answer":"需要通过实时查询获取天气信息。","expected_tools":["web_search"]}

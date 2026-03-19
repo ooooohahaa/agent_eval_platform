@@ -1,0 +1,6 @@
+{"sample_id":"1","question":"请检索公司请假制度并总结","reference_answer":"根据制度，年假按工龄分档，需提前审批。","expected_tools":["knowledge_retriever_tool"],"metadata":{"session_id":"s1"}}
+{"sample_id":"2","question":"再详细一点，补充审批流程","reference_answer":"审批流程包含发起申请、直属经理审批、人事归档。","expected_tools":["knowledge_retriever_tool"],"metadata":{"session_id":"s1"}}
+{"sample_id":"3","question":"帮我计算 128 * 64","reference_answer":"128 * 64 = 8192","expected_tools":["calculator_tool"],"metadata":{"session_id":"s2"}}
+{"sample_id":"4","question":"继续算一下 256 * 32","reference_answer":"256 * 32 = 8192","expected_tools":["calculator_tool"],"metadata":{"session_id":"s2"}}
+{"sample_id":"5","question":"今天北京天气怎么样","reference_answer":"需要通过实时查询获取天气信息。","expected_tools":["weather_tool"],"metadata":{"session_id":"s3"}}
+{"sample_id":"6","question":"刚才那个城市明天会下雨吗","reference_answer":"需要继续查询天气服务获取明日天气。","expected_tools":["weather_tool"],"metadata":{"session_id":"s3"}}
